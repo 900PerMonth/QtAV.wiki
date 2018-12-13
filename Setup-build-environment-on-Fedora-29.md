@@ -18,8 +18,6 @@ libass-devel
 mesa-libEGL
 mesa-libEGL-devel
 ninja-build
-compat-ffmpeg28
-compat-ffmpeg28-devel
 qt5-qtdeclarative-devel
 qt5-qtquickcontrols2-devel
 
@@ -33,5 +31,5 @@ rpm -i rpmfusion-free-release-28.noarch.rpm<br/>
 [How to Write a Minimal Qt QML application with CMake](https://www.apriorit.com/dev-blog/475-qt-qml-with-cmake)
 
 # Build
-cmake -GNinja -DCMAKE_C_COMPILER=gcc -DCMAKE_CXX_COMPILER=g++ -DCMAKE_BUILD_TYPE=RelWithDebInfo -DEXTRA_INCLUDE=/usr/include/compat-ffmpeg28 -DQTDIR=/usr/lib64/qt5 .<br/>
+cmake -GNinja -DCMAKE_C_COMPILER=gcc -DCMAKE_CXX_COMPILER=g++ -DCMAKE_BUILD_TYPE=RelWithDebInfo -DEXTRA_INCLUDE=/usr/include/ffmpeg -DQTDIR=/usr/lib64/qt5 .<br/>
 ninja
